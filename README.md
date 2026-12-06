@@ -13,6 +13,8 @@
   <img src="https://img.shields.io/badge/MCP-Claude%20Code%20%7C%20Copilot%20%7C%20Codex-555555" alt="MCP server for Claude Code, GitHub Copilot and Codex">
 </p>
 
+<p align="center"><a href="https://majewski.studio/#p5">See this project on majewski.studio</a></p>
+
 <p align="center">
   <a href="https://majewski.studio/assets/work/leks-graph.mp4"><img src="media/leks-graph.webp" width="100%" alt="A knowledge graph of linked notes turning in 3D"></a>
 </p>
@@ -21,7 +23,7 @@
 
 A search server for coding agents that runs on your own machine. It indexes the notes, decisions, specs, PDFs, Word files and code of your project and serves them over MCP. Your agent asks a question in plain words and gets the five passages that answer it best, each cited by file and line or by page, with the status of the note it comes from.
 
-In my tests Claude Code answered 89% of the questions right with LEKS against 75% without, on a 15% smaller bill. On 695 held-out questions about the Python PEPs LEKS had the right note in the top 5 for 93.4%, ahead of qmd, MemPalace and knowledge-rag.
+In my tests of version 3.0, Claude Code answered 89% of the questions right with LEKS against 75% without, on a 15% smaller bill. On 695 held-out questions about the Python PEPs LEKS had the right note in the top 5 for 93.4%, ahead of qmd, MemPalace and knowledge-rag.
 
 ## The problem
 
