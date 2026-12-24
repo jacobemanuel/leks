@@ -21,13 +21,15 @@
 
 ## What LEKS is
 
-A search server for coding agents that runs on your own machine. It indexes the notes, decisions, specs, PDFs, Word files and code of your project and serves them over MCP. Your agent asks a question in plain words and gets the five passages that answer it best, each cited by file and line or by page, with the status of the note it comes from.
+I built LEKS for questions like “Do we still key the build cache by file path?” A search can find two perfectly relevant notes that disagree. LEKS reads the link between the old decision and its replacement, ranks the current one first and shows the agent where to check it.
 
-In my tests of version 3.0, Claude Code answered 89% of the questions right with LEKS against 75% without, on a 15% smaller bill. On 695 held-out questions about the Python PEPs LEKS had the right note in the top 5 for 93.4%, ahead of qmd, MemPalace and knowledge-rag.
+On my own research notes, Claude Code answered **89 of 100 questions** correctly with LEKS 3.0 and 75 without it. In a separate [public comparison](docs/comparison.md) on 695 questions about Python proposals, LEKS 3.1 found the right document in the top five **93.4%** of the time. The closest alternative I tested, qmd, reached 86.5%.
+
+[Quick start](#quick-start) · [Watch a search](#how-leks-solves-it) · [Run the benchmark](docs/benchmark.md) · [How it works](docs/how-it-works.md)
 
 ## The problem
 
-On a project that runs for months the agent can't read everything, so it greps file names or opens whole files. That burns tokens and it still misses the note that answers. Or it finds a decision that matches the question perfectly, one you replaced three weeks ago, and builds on that. Keyword and vector search rank a passage by how well it matches. Whether it still holds is a different question, and on a long project that's the one that bites.
+In the [sample project](bench/fixtures/corpus), the old cache key used a file path and modification time. A fresh checkout changed every timestamp. The team switched to a hash of the inputs, but both decisions are still in the notes. That history is useful when you want to understand the change. It can also send a coding agent down the wrong path.
 
 ## How LEKS solves it
 
