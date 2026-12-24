@@ -21,11 +21,11 @@
 
 ## What LEKS is
 
-I built LEKS for questions like “Do we still key the build cache by file path?” A search can find two perfectly relevant notes that disagree. LEKS reads the link between the old decision and its replacement, ranks the current one first and shows the agent where to check it.
+I built LEKS for questions like "Do we still key the build cache by file path?" A search can find two perfectly relevant notes that disagree. LEKS reads the link between the old decision and its replacement, ranks the current one first and shows the agent where to check it.
 
 On my own research notes, Claude Code answered **89 of 100 questions** correctly with LEKS 3.0 and 75 without it. In a separate [public comparison](docs/comparison.md) on 695 questions about Python proposals, LEKS 3.1 found the right document in the top five **93.4%** of the time. The closest alternative I tested, qmd, reached 86.5%.
 
-[Quick start](#quick-start) · [Watch a search](#how-leks-solves-it) · [Run the benchmark](docs/benchmark.md) · [How it works](docs/how-it-works.md)
+[Quick start](#quick-start) | [Watch a search](#how-leks-solves-it) | [Run the benchmark](docs/benchmark.md) | [How it works](docs/how-it-works.md)
 
 ## The problem
 
